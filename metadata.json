@@ -1,0 +1,6 @@
+{
+  "name": "Bear Tracker",
+  "description": "A cozy, offline woodland-themed tracker for logging daily bears with a Bristol stool chart slider, calendar, map, stats, and Excel/CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
